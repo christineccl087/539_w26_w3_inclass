@@ -1,8 +1,24 @@
 h1{
     color: blue;
-    background-color: yellow;
+    background-color: rgb(242, 205, 205);
     font-family: Raleway, sans-serif;
     font-size: 24px;
     font-style: italic;
     font-weight: bold;
+    border: 10px solid rgb(64, 183, 112);
 }
+
+li{
+    border: 5px dotted rgb(124, 154, 200);
+    border-width: 2px;
+    border-radius: 5px;
+}
+
+h2{
+    color: rgb(16, 56, 79);
+    background-color: antiquewhite;
+    font-family: Ravie, cursive;
+    font-size: 20px;
+    font-weight: bold;
+}
+
